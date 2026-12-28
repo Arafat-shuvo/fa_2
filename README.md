@@ -177,3 +177,11 @@ After completing this repository, I aim to:
 ---
 
 ⭐ If you find this repository useful, feel free to give it a star!
+
+---
+
+## 💖 Support My Work
+
+If you find this project helpful, consider supporting my work on Patreon.
+
+[![Support me on Patreon](https://img.shields.io/badge/Support%20me%20on-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/ArafatShuvo)
